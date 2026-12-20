@@ -1,5 +1,9 @@
 # Buffed Sculk Catalysts
 
+<!-- site-link -->
+This wiki is also on the [wiki site](https://nikitacartes.github.io/NikitaCartesWiki/Buffed-Sculk-Catalysts/) with a Russian translation.
+<!-- /site-link -->
+
 Makes Sculk Catalysts drop 20 XP when mined, instead of the 5 XP they drop in
 vanilla.
 
