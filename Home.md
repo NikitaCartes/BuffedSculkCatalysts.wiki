@@ -1,33 +1,32 @@
+---
+source: 1e44fc6fcd7955e25b6fd810e9b7156a0bd07ee8
+---
+
 # Buffed Sculk Catalysts
 
-<!-- site-link -->
-This wiki is also on the [wiki site](https://nikitacartes.github.io/NikitaCartesWiki/Buffed-Sculk-Catalysts/) with a Russian translation.
-<!-- /site-link -->
+Заставляет скалк-катализаторы выбрасывать 20 опыта при добыче вместо 5 опыта в ванильной игре.
 
-Makes Sculk Catalysts drop 20 XP when mined, instead of the 5 XP they drop in
-vanilla.
+## Что меняет мод
 
-## What it changes
+В 1.19.1-pre6 количество опыта за добычу скалк-катализатора уменьшили с 20 до 5. Этот мод отменяет это изменение и возвращает 20 опыта.
 
-In 1.19.1-pre6 the XP dropped by a mined Sculk Catalyst was reduced from 20 to 5. This mod reverts that change, bringing the drop back to 20 XP.
+## Настройки
 
-## Settings
+Нет. Количество опыта фиксировано на 20, файла конфигурации нет.
 
-None. The XP amount is fixed at 20 and there is no config file.
-
-## Supported versions
+## Поддерживаемые версии
 
 - Fabric: 1.19.1 - 1.21.11, 26.1 - 26.3, 26.4
 - NeoForge: 1.21 - 1.21.11, 26.1 - 26.3, 26.4
 - Forge: 1.20.1
 
-## Links
+## Ссылки
 
 - [GitHub](https://github.com/NikitaCartes/BuffedSculkCatalysts)
 - [Modrinth](https://modrinth.com/mod/buffedsculkcatalysts)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/buffedsculkcatalysts)
 - [Discord](https://discord.gg/UY4nhvUzaK)
 
-## Changelog
+## Список изменений
 
-The changelog is on a separate page: [Changelog](Changelog).
+Список изменений находится на отдельной странице: [Список изменений](Changelog).

@@ -1,41 +1,45 @@
-# Buffed Sculk Catalysts changelog
+---
+source: bd18cc82dcc16b1eb5026a5b683bb8a7925a0c57
+---
+
+# Список изменений
 
 [Buffed Sculk Catalysts](Home)
 
 ## [1.1.4] - 2026-12-17
 
-### Added
+### Добавлено
 
-- Forge 1.20.1 support.
+- Поддержка Forge 1.20.1.
 
 ## [1.1.3] - 2026-12-11
 
-### Added
+### Добавлено
 
-- Minecraft 26.4 support.
+- Поддержка Minecraft 26.4.
 
 ## [1.1.2] - 2026-08-16
 
-### Added
+### Добавлено
 
-- NeoForge 1.21 - 1.21.11 support.
-- Minecraft 26.3 support.
+- Поддержка NeoForge 1.21 - 1.21.11.
+- Поддержка Minecraft 26.3.
 
 ## [1.1.1] - 2026-08-16
 
-### Added
+### Добавлено
 
-- A build of the current version for Fabric 1.19.1 - 1.21.11.
+- Сборка текущей версии для Fabric 1.19.1 - 1.21.11.
 
 ## [1.1.0] - 2026-07-04
 
-### Added
+### Добавлено
 
-- Minecraft 26.1 and 26.2 support.
-- NeoForge support.
+- Поддержка Minecraft 26.1 и 26.2.
+- Поддержка NeoForge.
 
 ## [1.0.0] - 2022-07-20
 
-### Added
+### Добавлено
 
-- First release for Fabric 1.19.1 and later.
+- Первый выпуск для Fabric 1.19.1 и новее.
